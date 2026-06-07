@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "BurjX Local KYC Flow",
+    "slug": "burjx-local-kyc-flow",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}
